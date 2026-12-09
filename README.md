@@ -4,11 +4,7 @@ Training-free word-list biasing for Whisper. A cheap CTC model checks which list
 entries are acoustically present in the clip; the best-supported few are then pushed
 into Whisper's beam search through a token trie (not through the prompt).
 
-```
-audio ──► Parakeet-CTC posteriors ──► score every list entry ──► top-k shortlist
-  │                                                                  │
-  └──────────► Whisper beam search  ◄── trie bonus with revocation ◄─┘
-```
+![Pipeline: CTC verifier shortlist, then trie bonus in Whisper beam search](docs/figures/pipeline.png)
 
 Full write-up with method and results: [`docs/solution_en.md`](docs/solution_en.md)
 ([PDF](docs/solution_en.pdf)). It also compares the method with NVIDIA NeMo's built-in
@@ -153,3 +149,7 @@ text = asr.transcribe([audio], tries=[asr.make_trie(shortlist, token_bonus=2.0)]
 - Lower-case and Capitalised variants of each entry are both rewarded, so casing of a
   boosted word can change (visible in German, where nouns are capitalised).
 - `token_bonus`, `top_k` and the shortlist threshold are untuned defaults.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

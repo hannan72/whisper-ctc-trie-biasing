@@ -24,17 +24,7 @@ The plan was therefore to build and measure a training-free method for Whisper.
 
 The method has two parts. Neither changes any model weights.
 
-```
-                 word list (any size)
-                        |
-audio --> Parakeet-CTC --> score each entry against the audio --> top-10 shortlist
-  |                                                                      |
-  |                                                                      v
-  +-------------------> Whisper beam search  <-- trie bonus on the shortlist's tokens
-                               |
-                               v
-                          transcript
-```
+![Pipeline: CTC verifier shortlist, then trie bonus in Whisper beam search](figures/pipeline.png)
 
 ### Part A: acoustic verifier (which list entries were probably spoken?)
 
