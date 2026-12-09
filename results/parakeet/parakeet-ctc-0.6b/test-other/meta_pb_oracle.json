@@ -1,0 +1,1 @@
+{"model": "nvidia/parakeet-ctc-0.6b", "split": "test-other", "beam": 8, "alpha": 1.0, "context_score": 1.0, "depth_scaling": 2.0, "top_k": 10, "gpu": "NVIDIA A100 80GB PCIe", "config": "pb_oracle", "seconds": 250.8, "tree_seconds": 13.1}

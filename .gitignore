@@ -1,0 +1,19 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+data/
+# Farsi write-up is kept local only
+docs/solution_fa.*
+# drafts and generated files
+docs/article_medium.*
+docs/post_linkedin.txt
+docs/*.html
+docs/figures/*.html
+# superseded / smoke-test runs and logs with local paths
+results/full/
+results/parakeet_smoke/
+results/parakeet_smoke2/
+results/*.log
+# duplicate copies of the CTC shortlist cache (the one in _shortlist/ is kept)
+results/a100/*/[a-z]*/shortlist_*.json

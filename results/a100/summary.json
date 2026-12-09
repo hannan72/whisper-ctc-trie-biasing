@@ -1,0 +1,146 @@
+{
+ "test-clean": {
+  "ctc_trie": {
+   "WER": 1.24,
+   "U-WER": 1.03,
+   "B-WER": 3.02,
+   "rare_recall": 97.07,
+   "listed_insertions": 6,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 164.3
+  },
+  "ctc_greedy": {
+   "WER": 2.22,
+   "U-WER": 1.38,
+   "B-WER": 9.37,
+   "rare_recall": 90.63,
+   "listed_insertions": 0,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 0.0
+  },
+  "base": {
+   "WER": 1.85,
+   "U-WER": 1.15,
+   "B-WER": 7.88,
+   "rare_recall": 92.14,
+   "listed_insertions": 1,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 160.2
+  },
+  "ctc_prompt": {
+   "WER": 2.41,
+   "U-WER": 1.9,
+   "B-WER": 6.79,
+   "rare_recall": 95.69,
+   "listed_insertions": 268,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 617.6
+  },
+  "oracle_trie": {
+   "WER": 1.25,
+   "U-WER": 1.05,
+   "B-WER": 2.98,
+   "rare_recall": 97.13,
+   "listed_insertions": 6,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 179.6
+  },
+  "prompt_full": {
+   "WER": 2.15,
+   "U-WER": 1.37,
+   "B-WER": 8.82,
+   "rare_recall": 92.47,
+   "listed_insertions": 71,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 659.6
+  },
+  "trie_full": {
+   "WER": 1.34,
+   "U-WER": 1.12,
+   "B-WER": 3.18,
+   "rare_recall": 96.96,
+   "listed_insertions": 9,
+   "ref_words": 52349,
+   "rare_words": 5497,
+   "seconds": 284.1
+  }
+ },
+ "test-other": {
+  "ctc_trie": {
+   "WER": 2.61,
+   "U-WER": 2.2,
+   "B-WER": 6.44,
+   "rare_recall": 93.62,
+   "listed_insertions": 7,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 194.4
+  },
+  "ctc_greedy": {
+   "WER": 4.06,
+   "U-WER": 2.44,
+   "B-WER": 19.09,
+   "rare_recall": 80.91,
+   "listed_insertions": 3,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 0.0
+  },
+  "base": {
+   "WER": 3.83,
+   "U-WER": 2.47,
+   "B-WER": 16.47,
+   "rare_recall": 83.57,
+   "listed_insertions": 6,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 196.2
+  },
+  "ctc_prompt": {
+   "WER": 4.56,
+   "U-WER": 3.81,
+   "B-WER": 11.51,
+   "rare_recall": 91.81,
+   "listed_insertions": 400,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 869.0
+  },
+  "oracle_trie": {
+   "WER": 2.53,
+   "U-WER": 2.16,
+   "B-WER": 6.0,
+   "rare_recall": 94.06,
+   "listed_insertions": 6,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 226.4
+  },
+  "prompt_full": {
+   "WER": 4.79,
+   "U-WER": 3.52,
+   "B-WER": 16.57,
+   "rare_recall": 84.04,
+   "listed_insertions": 87,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 701.7
+  },
+  "trie_full": {
+   "WER": 2.61,
+   "U-WER": 2.21,
+   "B-WER": 6.34,
+   "rare_recall": 93.72,
+   "listed_insertions": 7,
+   "ref_words": 52281,
+   "rare_words": 5081,
+   "seconds": 341.2
+  }
+ }
+}

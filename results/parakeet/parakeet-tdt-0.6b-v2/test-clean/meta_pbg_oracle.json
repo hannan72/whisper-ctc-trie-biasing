@@ -1,0 +1,1 @@
+{"model": "nvidia/parakeet-tdt-0.6b-v2", "split": "test-clean", "beam": 8, "alpha": 1.0, "context_score": 1.0, "depth_scaling": 2.0, "top_k": 10, "gpu": "NVIDIA A100-SXM4-40GB", "config": "pbg_oracle", "seconds": 192.8, "tree_seconds": 15.5}
