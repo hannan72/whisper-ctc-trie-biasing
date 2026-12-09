@@ -116,6 +116,7 @@ Listed words inserted although not spoken, out of about 52,000 reference words p
 NVIDIA NeMo already ships a training-free phrase booster for Parakeet: GPU phrase boosting (GPU-PB, also called TurboBias). It builds a token prefix tree from the list and adds its scores inside beam search. We ran it on the same benchmark: the same clips, the same 1,000-entry lists and the same scoring code.
 
 **Setup:**
+
 - **Models:** two Parakeet models, TDT 0.6b-v2 and CTC 0.6b, with NeMo 3.0.0.
 - **Decoding:** beam size 8 (`malsd_batch` for TDT, `beam_batch` for CTC).
 - **Boost weight:** 1.0. This is NeMo's default, and it was also the best of 0.5, 1, 2 and 4 on the 300-clip tuning subset.
@@ -145,6 +146,7 @@ What this shows:
 6. **Side observation:** Parakeet-CTC greedy through NeMo scores better (WER 1.85 / 3.78) than through the Hugging Face transformers port that our verifier uses (2.22 / 4.06). The verifier may get somewhat better with NeMo's audio front end. We did not investigate this.
 
 **Recommendation:**
+
 - For English, if the model can be chosen, Parakeet-TDT with NeMo boosting and beam search is the strongest and simplest option.
 - If Whisper is needed (other languages, translation, an existing pipeline), our trie decoder brings it close.
 - The CTC verifier is only worth adding for very large lists, with either model.
